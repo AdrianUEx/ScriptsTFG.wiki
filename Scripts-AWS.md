@@ -1,4 +1,4 @@
-A continuación se describen las diferentes versiones de script desarrolladas empleando el AWS IoT Device SDK para Python:
+A continuación se describen las diferentes versiones de script desarrolladas empleando el [AWS IoT Device SDK para Python](https://github.com/aws/aws-iot-device-sdk-python-v2):
 * **basic_discovery.py** : versión básica incluida en el awsiotsdk. Permite realizar el descubrimiento de dispositivos y posteriormente mandar 10 mensajes con un intervalo de 1 segundo cada uno para poder visualizar correctamente el funcionamiento por consola.
 
 * **basic_discovery_v2.py** : esta versión cuenta con muchísimos comentarios nuevos, realizados según se investigaba. También cuenta con *print()* adicionales para organizar mejor la información por consola y facilitar la labor de debug. 
