@@ -1,4 +1,4 @@
-A continuación se describen las diferentes versiones de script desarrolladas empleando el Azure IoT Device SDK para Python:
+A continuación se describen las diferentes versiones de script desarrolladas empleando el [Azure IoT Device SDK para Python](https://github.com/Azure/azure-iot-sdk-python):
 
 * **send_message.py** : versión básica incluida en azureiotsdk. Cuenta con múltiples bucles *for* separados para mandar distintas ráfagas de mensajes. 
 Se trata de un script simple que se conecta a un dispositivo, manda distintas ráfagas de mensajes para que el desarrollador aprenda su funcionamiento, y se desconecta.
