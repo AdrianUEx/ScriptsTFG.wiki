@@ -13,4 +13,5 @@ Los scripts desarrollados para este fin se describen a continuación:
 * **consumoShelly_500ms.js** : versión mejorada del script anterior. Se ha reducido el intervalo para extraer las métricas con mayor precisión. Adicionalmente se extraen los valores recogidos al final de la ejecución. Incluye una tabla con distintos datos para ajustar las variables del script y adaptarlo a las necesidades de medición.
 
 * **consumoShelly_500ms_v2.js** : intento fallido de mejora del script anterior, conservando el mismo funcionamiento. Esta versión trataba de devolver los valores como CSV, así como otros cambios menores para reducir el uso de variables para aligerar el peso del script.
-:arrow_left:
+
+[:arrow_left:Volver a Home](https://github.com/AdrianUEx/ScriptsTFG/wiki)
