@@ -17,10 +17,10 @@ Los scripts desarrollados para este fin se describen a continuación:
 * **consumoShelly_500ms_v2.js** : intento fallido de mejora del script anterior, conservando el mismo funcionamiento. Esta versión trataba de devolver los valores como CSV, así como otros cambios menores para reducir el uso de variables para aligerar el peso del script.
 
 # Información sobre el dispositivo
-Fabricante: Shelly
+**Fabricante:** Shelly
 
-Modelo: Plus 1PM
+**Modelo:** Plus 1PM
 
-Firmware: 1.6.1
+**Firmware:** 1.6.1
 
 [:arrow_left:Volver a Home](https://github.com/AdrianUEx/ScriptsTFG/wiki)
