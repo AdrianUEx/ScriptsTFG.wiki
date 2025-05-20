@@ -4,7 +4,7 @@ La extracción habitual de los datos de consumo energético se realiza a través
 Sin embargo, introduciéndose en el interior del Shelly a través de su red AP se pudo introducir un script en el apartado indicado para ello.
 Este apartado incluye algunos snippets para ayudar a la labor del programador, pero no hizo falta usar ninguno.
 
-Utilizando el script es posible tomar los datos de manera local en tiempo real de igual manera a como funciona el propio dispositivo, información extraída de la API de Shelly y su empleo.
+Utilizando el script es posible tomar los datos de manera local en tiempo real de igual manera a como funciona el propio dispositivo, información extraída de la [API de Shelly](https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Switch/#status) y su empleo.
 Esta solución permite, si se tiene acceso al dispositivo, comprobar el consumo registrado sin necesidad de registrarse en el portal, eludiendo así el problema de backend de Shelly.
 
 Los scripts desarrollados para este fin se describen a continuación:
