@@ -8,3 +8,5 @@ También se ha creado una variable con el _connection_string_ necesario para pod
 Al utilizar el mismo código que su homólogo de AWS, conforma una versión lista para su uso.
 
 * **send_message_60s_255KB.py** : esta versión presenta el mismo código que la versión de 127KB. El tamaño máximo de mensaje es el doble que con IoT Core, siendo el máximo permitido por IoT Hub.
+
+[:arrow_left:Volver a Home](https://github.com/AdrianUEx/ScriptsTFG/wiki)
