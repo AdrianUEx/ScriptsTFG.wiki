@@ -24,4 +24,4 @@ Tampoco muestra la variable 'cmdData' por consola, por lo que queda más limpia 
 * **basic_discovery_v6_60s.py** : igual que la v5 en términos de rendimiento y consumo de recursos, ya que cuenta con el mismo código funcional. 
 Esta versión presenta un código mucho más limpio de comentarios para su posible reutilización y modificación en otros entornos.
 
-[:arrow_left:Volver a Home](..)
+[:arrow_left:Volver a Home](https://github.com/AdrianUEx/ScriptsTFG/wiki)
